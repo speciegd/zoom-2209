@@ -1,0 +1,93 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "community.zoom-2209",
+	"name": "Zoooom! (2.2091 port)",
+	"version": "1.5.0",
+	"description": "Allows you to zoom while paused! Unofficial port to GD 2.2091 of the mod by Bobby Shmurner.",
+	"links": {
+		"source": "https://github.com/BobbyShmurner/Zoom"
+	},
+	"dependencies": {
+		"geode.node-ids": {
+			"version": ">=v1.23.3",
+			"importance": "required"
+		}
+	},
+	"resources": {
+		"sprites": [
+			"resources/*.png"
+		]
+	},
+	"tags": [
+		"enhancement",
+		"interface",
+		"offline",
+		"utility"
+	],
+	"settings": {
+		"zoom-sensitivity": {
+			"name": "Zoom Speed",
+			"description": "The zoom sensitivity. Higher values zoom in faster.",
+			"type": "float",
+			"default": 1,
+			"min": 0.1,
+			"max": 10,
+			"control": {
+				"slider": true
+			},
+			"platforms": [
+				"win",
+				"mac"
+			]
+		},
+		"toggle-menu": {
+			"name": "Toggle Menu",
+			"description": "Press to manually toggle the visibility of the pause menu.",
+			"type": "keybind",
+			"default": "Home",
+			"platforms": [
+				"win",
+				"mac"
+			]
+		},
+		"auto-hide-menu": {
+			"name": "Auto Hide Menu",
+			"description": "Automatically hides the menu when you zoom in.",
+			"type": "bool",
+			"default": true,
+			"platforms": [
+				"win",
+				"mac"
+			]
+		},
+		"auto-show-menu": {
+			"name": "Auto Show Menu",
+			"description": "Automatically shows the menu when you zoom back out.",
+			"type": "bool",
+			"default": true,
+			"platforms": [
+				"win",
+				"mac"
+			]
+		},
+		"alt-disables-zoom": {
+			"name": "Alt Disables Zoom",
+			"description": "Disables zooming while Alt is held.",
+			"type": "bool",
+			"default": true,
+			"platforms": [
+				"win",
+				"mac"
+			]
+		}
+	},
+	"developers": [
+		"Bobby Shmurner"
+	]
+}
